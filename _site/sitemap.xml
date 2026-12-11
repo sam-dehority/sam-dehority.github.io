@@ -65,8 +65,8 @@
 <lastmod>2025-12-04T00:00:00-05:00</lastmod>
 </url>
 <url>
-<loc>http://localhost:4000/teaching/2026-fall-Algebras</loc>
-<lastmod>2026-02-09T00:00:00-05:00</lastmod>
+<loc>http://localhost:4000/teaching/2026-fall-Algebra</loc>
+<lastmod>2026-11-12T00:00:00-05:00</lastmod>
 </url>
 <url>
 <loc>http://localhost:4000/teaching/2026-fall-MultivariableCalculus</loc>
@@ -289,6 +289,10 @@
 <url>
 <loc>http://localhost:4000/files/2023-Fall-CalcI/syllabus.pdf</loc>
 <lastmod>2024-09-05T17:18:30-04:00</lastmod>
+</url>
+<url>
+<loc>http://localhost:4000/files/2026-fall-Algebra/math_3800_lecture_notes.pdf</loc>
+<lastmod>2026-12-11T11:22:39-05:00</lastmod>
 </url>
 <url>
 <loc>http://localhost:4000/files/2026-fall-MultivariableCalculus/ws1.pdf</loc>
