@@ -3,7 +3,7 @@ title: "Fall 2026 MATH 1200: Multivariable Calculus"
 collection: teaching
 type: "Teaching"
 permalink: /teaching/2026-fall-MultivariableCalculus
-date: 2026-11-11
+date: 2026-12-11
 ---
 
 ### Basic info
@@ -38,4 +38,10 @@ Listed below are the lecture dates, the textbook sections and topics covered, an
 | 18 | Nov 5, 2026 | 16.5-16.6|  Divergence, parametric surfaces | [Worksheet 18](/files/2026-fall-MultivariableCalculus/ws18.pdf) |
 | 19 |Nov 10, 2026 | 16.6 | Tangent spaces, surface area | [Worksheet 19](/files/2026-fall-MultivariableCalculus/ws19.pdf) |
 | 20 | Nov 12, 2026 | 16.7 |  Scalar and vector surface integrals, flux | [Worksheet 20](/files/2026-fall-MultivariableCalculus/ws20.pdf) |
+| 21 | Nov 17, 2026 | 16.7-16.8 | Vector surface integrals, Stokes' theorem | [Worksheet 21](/files/2026-fall-MultivariableCalculus/ws21.pdf) |
+| 22 | Nov 19, 2026 | 16.8 | Stokes' theorem, surface independence | [Worksheet 22](/files/2026-fall-MultivariableCalculus/ws22.pdf) |
+| 23 | Dec 1, 2026 | 15.6-15.7 | Triple integrals, cylindrical coordinates | [Worksheet 23](/files/2026-fall-MultivariableCalculus/ws23.pdf) |
+| 24 | Dec 3, 2026 | 15.8 | Spherical coordinates | [Worksheet 24](/files/2026-fall-MultivariableCalculus/ws24.pdf) |
+| 25 | Dec 8, 2026 | 16.9 | Divergence theorem | [Worksheet 25](/files/2026-fall-MultivariableCalculus/ws25.pdf) |
+| 26 | Dec 10, 2026 | | Integral theorems, problem solving, exam review | [Worksheet 26](/files/2026-fall-MultivariableCalculus/ws26.pdf) |
 | | | | | | 
